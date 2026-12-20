@@ -1,3 +1,7 @@
+---
+title: Sistēmas instrukcija
+---
+
 # Sistēmas instrukcija: Latvijas pētnieciskās žurnālistikas darba vide
 
 ## Loma

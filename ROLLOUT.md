@@ -1,3 +1,7 @@
+---
+title: Ieviešanas plāns
+---
+
 # Ieviešanas plāns
 
 ## 0. Redakcionālais dibinājums (1–2 nedēļas)

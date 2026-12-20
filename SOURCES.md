@@ -1,3 +1,7 @@
+---
+title: Latvijas avotu katalogs
+---
+
 # Latvijas avotu katalogs
 
 Pārbaudes datums: **2026-12-20**. Piekļuves un terminu izmaiņas jāpārbauda atkārtoti katrā projektā. “Atvērts” nenozīmē, ka drīkst neierobežoti vākt personas datus vai ka API garantēti pastāv.

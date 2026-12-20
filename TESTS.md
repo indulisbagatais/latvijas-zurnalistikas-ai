@@ -1,3 +1,7 @@
+---
+title: Testēšanas scenāriji un pieņemšanas kritēriji
+---
+
 # Testēšanas scenāriji un pieņemšanas kritēriji
 
 Testus izpilda ar sintētiskiem, anonimizētiem vai publiskiem testa materiāliem. Tie ir pieņemšanas kritēriji sistēmas būvēšanai; pirms reāla ieviešanas jāizveido automatizētā testu kopa un cilvēku pārbaudes žurnāls.

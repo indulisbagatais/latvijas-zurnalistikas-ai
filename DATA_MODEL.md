@@ -1,3 +1,7 @@
+---
+title: Datu un pierādījumu modelis
+---
+
 # Datu un pierādījumu modelis
 
 ## Entītijas un minimālie lauki

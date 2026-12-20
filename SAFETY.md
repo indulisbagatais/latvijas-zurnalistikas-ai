@@ -1,3 +1,7 @@
+---
+title: Privātuma, juridiskās, drošības un ētikas kontroles
+---
+
 # Privātuma, juridiskās, drošības un ētikas kontroles
 
 Šī ir redakcionāla kontrole, ne juridiska konsultācija. Katras publikācijas juridiskais izvērtējums jāpielāgo konkrētajiem faktiem un spēkā esošajām Latvijas/ES normām.

@@ -1,3 +1,7 @@
+---
+title: Arhitektūra un darbības līgums
+---
+
 # Arhitektūra un darbības līgums
 
 ## 1. Mērķis un robežas
